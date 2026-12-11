@@ -1,9 +1,4 @@
 {
-  "https://caravanmagazine.in/news/delhi-police-beats-caravan-journalist-sir-protests": {
-    "title": "News / News Delhi Police beats and detains a Caravan journalist during CEC protests The Caravan",
-    "category": "News",
-    "first_seen": "2026-11-11T17:53:22.997519+00:00"
-  },
   "https://caravanmagazine.in/politics/unveiling-the-rss": {
     "title": "Politics / Essay Exposing the largest far-right network in history Felix Pal",
     "category": "Politics",
@@ -183,5 +178,10 @@
     "title": "Politics / Commentary The inability to address Delhi’s air crisis is a sign of a failing democracy Vaibhav Vats",
     "category": "Politics",
     "first_seen": "2026-12-09T04:47:02.165158+00:00"
+  },
+  "https://caravanmagazine.in/politics/ram-mandir-theft-modi-men": {
+    "title": "Politics / Reportage The Ram Mandir donations theft and Modi’s men who should answer for it Dhirendra K Jha , Amrita Singh",
+    "category": "Politics",
+    "first_seen": "2026-12-11T23:29:58.615905+00:00"
   }
 }
